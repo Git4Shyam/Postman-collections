@@ -1,0 +1,16 @@
+$kind: http-request
+url: https://todo-task-impl-api-r8uoag.5sc6y6-4.usa-e2.cloudhub.io/api/tasks/9
+method: PUT
+headers:
+  Authorization: "{{bearer_token_0wf4}}"
+body:
+  type: json
+  content: |-
+    {
+            "title": "learn salesforce",
+            "description": "learn python daily",
+            "dueDate": "2027-12-30",
+            "completed": false
+        }
+settings: {}
+order: 4000

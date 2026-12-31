@@ -1,0 +1,27 @@
+$kind: mcp-request
+description: ""
+transport: sse
+url: https://agent-network-shared-gw-r8uoag.5sc6y6-1.usa-e2.cloudhub.io/todo-tasks/mcp
+headers:
+  Authorization: "{{bearer_token_0z00}}"
+message: |-
+  {
+    "method": "tools/call",
+    "params": {
+      "name": "put_tasks_taskid",
+      "arguments": {
+        "body": {
+          "completed": false,
+          "description": "take medicines",
+          "dueDate": "2027-01-01",
+          "title": "take medicines"
+        },
+        "taskId": "11"
+      }
+    }
+  }
+settings:
+  version: auto
+  strictSSL: false
+  requestTimeout: 0
+order: 4000

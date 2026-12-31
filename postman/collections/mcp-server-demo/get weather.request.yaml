@@ -1,0 +1,19 @@
+$kind: mcp-request
+description: ""
+transport: sse
+url: https://agent-network-shared-gw-r8uoag.5sc6y6-1.usa-e2.cloudhub.io/weather-mcp/mcp
+message: |-
+  {
+    "method": "tools/call",
+    "params": {
+      "name": "get_weather",
+      "arguments": {
+        "city": "Chennai"
+      }
+    }
+  }
+settings:
+  version: auto
+  strictSSL: false
+  requestTimeout: 0
+order: 2000

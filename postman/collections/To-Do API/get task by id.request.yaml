@@ -1,0 +1,7 @@
+$kind: http-request
+url: https://todo-task-impl-api-r8uoag.5sc6y6-4.usa-e2.cloudhub.io/api/tasks/2
+method: GET
+headers:
+  Authorization: "{{bearer_token_0e8v}}"
+settings: {}
+order: 3000

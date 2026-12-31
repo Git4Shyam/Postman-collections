@@ -1,0 +1,14 @@
+$kind: http-request
+url: https://todo-task-impl-api-r8uoag.5sc6y6-4.usa-e2.cloudhub.io/api/tasks
+method: GET
+headers:
+  Authorization: "{{bearer_token_168s}}"
+queryParams:
+  - key: completed
+    value: "false"
+    disabled: true
+  - key: dueDate
+    value: 2027-01-01
+    disabled: true
+settings: {}
+order: 1000

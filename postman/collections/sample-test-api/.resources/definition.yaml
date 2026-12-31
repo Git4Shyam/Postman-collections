@@ -1,0 +1,23 @@
+$kind: collection
+description: ""
+variables:
+  - key: bearer_token_09wv
+    secret: true
+  - key: bearer_token_11qv
+    secret: true
+  - key: bearer_token_0714
+    secret: true
+  - key: bearer_token_0g8z
+    secret: true
+  - key: bearer_token_0ked
+    secret: true
+  - key: bearer_token_12sv
+    secret: true
+  - key: bearer_token_0hj5
+    secret: true
+  - key: bearer_token_13g4
+    secret: true
+  - key: bearer_token_0cdw
+    secret: true
+  - key: bearer_token_0gnn
+    secret: true

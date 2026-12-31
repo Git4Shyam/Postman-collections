@@ -1,0 +1,20 @@
+# Use this workspace to collaborate
+workspace:
+  id: b4db3118-4c89-4238-8420-13a99f39dd49
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+cloudResources:
+  collections:
+    ../postman/collections/todo-tasks-agent-network: 6b35f8beb67e52f6a1935089
+    ../postman/collections/sample-test-api: 6613080-174f9326-2439-4847-aec8-4a0fc5bad4df
+    ../postman/collections/oauth-consumer-app: 6613080-c5b6c0f5-ae7d-418d-9392-cb497eb2c92d
+    ../postman/collections/oauth-provider-app: 6613080-b05414f0-79e4-4281-8f0c-a500ee3fd3f9
+    ../postman/collections/weather-agent-network: 6613080-9552c4aa-3ad0-48b8-ae03-0d1b7d696582
+    ../postman/collections/mcp-server-demo: 6b2c011fd2b1abc69ba43af7
+    ../postman/collections/To-Do API: 6613080-a7254e46-4663-48de-8591-1f6f59227bbc
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/
